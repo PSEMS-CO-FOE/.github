@@ -74,7 +74,7 @@ Each course configures its own stages, marking scheme and evaluation rules, so t
 
 <div align="center">
 
-| **19** | **720** | **186** | **630+** | **<!-- commit-total:start -->700<!-- commit-total:end -->** |
+| **19** | **720** | **186** | **630+** | **<!-- commit-total:start -->829<!-- commit-total:end -->** |
 |:---:|:---:|:---:|:---:|:---:|
 | AI capabilities | past projects in the knowledge base | API endpoints | automated tests | commits |
 
@@ -85,18 +85,18 @@ Each course configures its own stages, marking scheme and evaluation rules, so t
 <!-- commit-stats:start -->
 | Repository | Commits | Branches | Last commit |
 |---|---:|---:|---|
-| `psems-frontend` | 389 | 24 | 2026-12-23 |
-| `psems-backend` | 301 | 25 | 2026-12-23 |
-| `psems-ml-service` | 8 | 2 | 2026-07-31 |
+| `psems-frontend` | 421 | 25 | 2026-12-23 |
+| `psems-backend` | 332 | 26 | 2026-12-25 |
+| `psems-ml-service` | 74 | 2 | 2026-12-25 |
 | `psems-infra` | 2 | 1 | 2026-07-05 |
-| **Total** | **700** | | |
+| **Total** | **829** | | |
 
 ```mermaid
 xychart-beta
     title "Commits per month"
     x-axis ["Jul 26", "Aug 26", "Sep 26", "Oct 26", "Nov 26", "Dec 26"]
     y-axis "Commits"
-    bar [37, 154, 223, 87, 151, 48]
+    bar [37, 162, 223, 119, 228, 60]
 ```
 
 <sub>Since 2026-07-05 · updated automatically</sub>
